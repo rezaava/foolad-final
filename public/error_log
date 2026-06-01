@@ -1,0 +1,1029 @@
+[06-Dec-2025 00:01:46 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/malisani/azmoon.yazd.ac.ir/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/malisani/azmoon.yazd.ac.ir/index.php(34): require('/home/malisani/...')
+#3 {main}
+  thrown in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 00:01:47 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/malisani/azmoon.yazd.ac.ir/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/malisani/azmoon.yazd.ac.ir/index.php(34): require('/home/malisani/...')
+#3 {main}
+  thrown in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 00:01:48 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/malisani/azmoon.yazd.ac.ir/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/malisani/azmoon.yazd.ac.ir/index.php(34): require('/home/malisani/...')
+#3 {main}
+  thrown in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 00:01:49 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/malisani/azmoon.yazd.ac.ir/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/malisani/azmoon.yazd.ac.ir/index.php(34): require('/home/malisani/...')
+#3 {main}
+  thrown in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 00:01:49 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/malisani/azmoon.yazd.ac.ir/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/malisani/azmoon.yazd.ac.ir/index.php(34): require('/home/malisani/...')
+#3 {main}
+  thrown in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 00:01:51 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/malisani/azmoon.yazd.ac.ir/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/malisani/azmoon.yazd.ac.ir/index.php(34): require('/home/malisani/...')
+#3 {main}
+  thrown in /home/malisani/azmoon.yazd.ac.ir/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:33:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:33:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:33:10 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:33:48 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:34:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:34:21 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:34:33 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:34:44 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:34:59 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:35:25 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:35:27 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:35:35 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:35:37 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:36:08 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:36:26 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:36:34 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:36:52 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:36:58 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:02 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:03 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:07 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:08 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:11 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:21 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:23 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:28 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:29 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:33 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:36 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:38 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:43 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:48 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:51 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:53 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:53 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:54 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:55 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:56 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:57 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:57 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:57 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:58 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:37:59 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:00 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:02 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:03 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:07 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:08 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:10 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:12 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:15 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:19 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:20 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:21 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:22 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:24 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:25 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:27 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:28 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:29 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:32 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:42 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:38:44 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:08 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:10 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:10 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:11 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:13 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:22 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:34 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:36 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:38 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:39 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:43 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:44 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:53 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:54 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:56 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:57 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:58 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:59 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:39:59 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:00 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:00 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:00 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:01 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:01 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:01 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:02 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:02 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:02 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:03 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:03 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:03 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:03 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:04 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:05 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:07 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:07 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:07 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:07 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:12 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:17 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:20 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:20 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:22 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:28 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:31 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:39 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:41 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:48 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:50 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:51 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:40:54 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:41:06 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:41:11 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:41:19 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
+[06-Dec-2025 21:41:27 Asia/Tehran] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/azmoonya/public_html/core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/azmoonya/public_html/core/vendor/composer/autoload_real.php(25): require()
+#1 /home/azmoonya/public_html/core/vendor/autoload.php(22): ComposerAutoloaderInitbfe12996eeecb6fdc8713a9fd9d431f8::getLoader()
+#2 /home/azmoonya/public_html/index.php(34): require('/home/azmoonya/...')
+#3 {main}
+  thrown in /home/azmoonya/public_html/core/vendor/composer/platform_check.php on line 22
